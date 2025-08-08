@@ -1,9 +1,11 @@
 # Structure
 For organizational sake, make a folder in your project called ``HUDs``, and create a folder in that with the name of your custom HUD. 
+
 Your HUD project folder can optionally contain these folders:
 - ``Animations``
 - ``Audio``
 - ``Materials``
+- ``Prefabs``
 - ``Fonts``
 - ``Sprites``
 - ``Textures``
