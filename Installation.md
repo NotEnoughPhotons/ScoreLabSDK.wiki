@@ -10,4 +10,5 @@
 3. Navigate to ``Window > Package Manager``
 4. Click the ``Packages`` tab on the top of the window, and select ``Unity Registry``
 5. Click on the ``VR`` package, and then install it
-3. Download the [ScoreLabSDK](https://github.com/NotEnoughPhotons/ScoreLabSDK/archive/refs/heads/main.zip) and then drag the ``ScoreLabSDK-main`` folder into your Unity project.
+   - If Unity wants you to restart after that, just do it
+6. Download the [ScoreLabSDK](https://github.com/NotEnoughPhotons/ScoreLabSDK/archive/refs/heads/main.zip) and then drag the ``ScoreLabSDK-main`` folder into your Unity project.
